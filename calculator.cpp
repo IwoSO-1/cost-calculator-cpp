@@ -41,8 +41,8 @@ double read_number(string prompt, double min_value, double max_value)
 
 int main()
 {
-    SetConsoleOutputCP(CP_UTF8);
-    SetConsoleCP(CP_UTF8);
+    SetConsoleOutputCP(1251);
+    SetConsoleCP(1251);
 
     cout << "Калькулятор себестоимости продукции" << endl;
 
